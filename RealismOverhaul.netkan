@@ -8,9 +8,10 @@ abstract: >-
   Multipatch to KSP to give spacecraft components realistic stats and sizes, and
   performance based on real-world spacecraft.
 license: CC-BY-SA
-release_status: stable
 depends:
   - name: ModuleManager
+  - name: TweakScaleRescaled-Redist
+    suppress_recommendations: true
   - name: AdvancedJetEngine
     suppress_recommendations: true
   - name: FAR
@@ -44,18 +45,16 @@ recommends:
   - name: MechJeb2
   - name: ProceduralFairings
   - name: ProceduralParts
-  - any_of:
-      - name: RCSBuildAid
-      - name: RCSBuildAidCont
+  - name: RCSBuildAid
   - name: RealSolarSystem
+  - name: TexturesUnlimited
+  - name: RSSVE-Textures
   - any_of:
       - name: RemoteTech
       - name: RealAntennas
   - any_of:
       - name: Kerbalism-Config-RO
       - name: TACLS
-  - name: TexturesUnlimited
-  - name: RSSVE-Textures
 suggests:
   - name: RealismOverhaulCraftFiles
   - name: ALCOR
@@ -103,6 +102,7 @@ suggests:
       - name: Restock
   - name: UniversalStorage
   - name: VenStockRevamp-NewParts
+  - name: KerbalWind
 provides:
   - RealPlumeConfigs
   - RealFuels-Engine-Configs
@@ -113,6 +113,9 @@ conflicts:
   - name: TestFlightConfig
   - name: StockWaterfallEffects
   - name: WaterfallRestock
+  - name: DeadlyReentry
+  - name: EngineLightRelit
+  - name: RocketSoundEnhancement
 resources:
   homepage: >-
     http://forum.kerbalspaceprogram.com/index.php?/topic/155700-122-realism-overhaul-v1150-05262017/
